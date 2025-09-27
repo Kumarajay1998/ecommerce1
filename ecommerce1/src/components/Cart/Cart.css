@@ -1,0 +1,28 @@
+.cart-main {
+  max-width: 500px;
+  margin: 32px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(80,80,120,0.09);
+  padding: 24px;
+}
+
+.cart-main ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-main li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.cart-main img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin-right: 12px;
+}

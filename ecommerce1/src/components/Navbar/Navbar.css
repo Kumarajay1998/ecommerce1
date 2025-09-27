@@ -1,0 +1,21 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f1f1;
+  padding: 12px 24px;
+  border-bottom: 1px solid #e1e1e1;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar a {
+  margin: 0 12px;
+  color: #1565c0;
+  font-size: 1em;
+}
+
+.navbar a:visited {
+  color: #004080;
+}
